@@ -1,5 +1,7 @@
 # Question 1: SSE vs WebSocket for LLM Streaming Output
 
+**[English](../en/01-sse-vs-websocket.md) | [中文](../zh/01-sse-vs-websocket.md)**
+
 ## Question
 
 **For frontend implementation of large language model streaming output, what is the selection logic between SSE (Server-Sent Events) and WebSocket? What are their respective advantages, disadvantages, and applicable scenarios (considering high concurrency and cross-platform compatibility)?**

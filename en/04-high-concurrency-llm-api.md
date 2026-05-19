@@ -1,5 +1,7 @@
 # Question 4: High-Concurrency LLM API Design
 
+**[English](../en/04-high-concurrency-llm-api.md) | [中文](../zh/04-high-concurrency-llm-api.md)**
+
 ## Question
 
 **For an LLM API with peak QPS of 100+, how do you implement queuing, peak shaving, batch inference, and priority scheduling? (Combined with vLLM/TGI practical implementation)**

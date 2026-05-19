@@ -1,5 +1,7 @@
 # Question 2: Agent Execution Loop in Production
 
+**[English](../en/02-agent-execution-loop.md) | [中文](../zh/02-agent-execution-loop.md)**
+
 ## Question
 
 **How do you implement the Agent execution loop (Plan→Act→Observe→Reflect) in production environments? How do you design exception handling for each stage (such as Act failures, Observe returning no results)?**

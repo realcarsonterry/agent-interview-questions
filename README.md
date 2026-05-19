@@ -1,5 +1,7 @@
 # AI Agent Engineer Interview Questions & Answers
 
+**[English](README.md) | [中文](README_zh.md)**
+
 A comprehensive collection of technical interview questions and detailed answers for AI Agent Engineer positions, covering production-level system design, architecture, and implementation.
 
 ## 📋 Overview
@@ -14,7 +16,9 @@ This repository contains in-depth Q&A covering critical topics for building prod
 
 ## 📚 Questions
 
-### 1. [SSE vs WebSocket for LLM Streaming Output](./01-sse-vs-websocket.md)
+### 1. [SSE vs WebSocket for LLM Streaming Output](./en/01-sse-vs-websocket.md)
+**[English](./en/01-sse-vs-websocket.md) | [中文](./zh/01-sse-vs-websocket.md)**
+
 **Topic**: Frontend implementation of LLM streaming output
 
 **Key Points**:
@@ -25,7 +29,9 @@ This repository contains in-depth Q&A covering critical topics for building prod
 
 ---
 
-### 2. [Agent Execution Loop in Production](./02-agent-execution-loop.md)
+### 2. [Agent Execution Loop in Production](./en/02-agent-execution-loop.md)
+**[English](./en/02-agent-execution-loop.md) | [中文](./zh/02-agent-execution-loop.md)**
+
 **Topic**: Implementing Plan→Act→Observe→Reflect loops in production
 
 **Key Points**:
@@ -36,7 +42,9 @@ This repository contains in-depth Q&A covering critical topics for building prod
 
 ---
 
-### 3. [Million-Scale Document RAG System](./03-million-scale-rag.md)
+### 3. [Million-Scale Document RAG System](./en/03-million-scale-rag.md)
+**[English](./en/03-million-scale-rag.md) | [中文](./zh/03-million-scale-rag.md)**
+
 **Topic**: Designing RAG systems with <200ms retrieval latency
 
 **Key Points**:
@@ -47,7 +55,9 @@ This repository contains in-depth Q&A covering critical topics for building prod
 
 ---
 
-### 4. [High-Concurrency LLM API Design](./04-high-concurrency-llm-api.md)
+### 4. [High-Concurrency LLM API Design](./en/04-high-concurrency-llm-api.md)
+**[English](./en/04-high-concurrency-llm-api.md) | [中文](./zh/04-high-concurrency-llm-api.md)**
+
 **Topic**: Handling 100+ QPS for LLM inference
 
 **Key Points**:
@@ -55,17 +65,6 @@ This repository contains in-depth Q&A covering critical topics for building prod
 - Peak shaving and traffic smoothing
 - Dynamic batch inference (Continuous Batching)
 - vLLM/TGI practical implementation
-
----
-
-### 5. [Prompt Injection Defense](./05-prompt-injection-defense.md)
-**Topic**: Production-grade security against prompt injection attacks
-
-**Key Points**:
-- Attack principles and types
-- Multi-layer defense architecture
-- Defensive prompt engineering
-- Input/output filtering and monitoring
 
 ---
 

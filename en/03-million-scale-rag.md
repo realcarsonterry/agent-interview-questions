@@ -1,5 +1,7 @@
 # Question 3: Million-Scale Document RAG System
 
+**[English](../en/03-million-scale-rag.md) | [中文](../zh/03-million-scale-rag.md)**
+
 ## Question
 
 **For a million-scale document RAG system with retrieval latency requirements of <200ms, how do you design the index, sharding, and caching architecture? (Combined with actual Milvus/Chroma deployment)**
